@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>DecorNest uPVC Interiors | Premium Furniture Nagpur</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Manrope:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        goldlight: '#F4CF57',
+                        golddark: '#AA8C2C',
+                        richblack: '#050505',
+                        charcoal: '#0F0F0F',
+                        cardbg: '#141414'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Manrope"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'gold-gradient': 'linear-gradient(135deg, #D4AF37 0%, #F4CF57 50%, #AA8C2C 100%)',
+                        'dark-gradient': 'linear-gradient(to bottom, #000000, #0F0F0F)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #050505;
+            color: #e5e5e5;
+            overflow-x: hidden;
+        }
+
+        /* --- ROYAL GOLD TEXT EFFECT --- */
+        .text-gold-gradient {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            background-size: 200% auto;
+            animation: shine 5s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        /* --- PREMIUM BUTTON --- */
+        .btn-royal {
+            background: linear-gradient(90deg, #D4AF37 0%, #F4CF57 50%, #D4AF37 100%);
+            background-size: 200% auto;
+            color: #000;
+            transition: all 0.4s ease;
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .btn-royal:hover {
+            background-position: right center;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+            transform: translateY(-2px);
+        }
+
+        /* --- GLASS CARDS --- */
+        .glass-card {
+            background: rgba(20, 20, 20, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            transition: all 0.4s ease;
+        }
+        .glass-card:hover {
+            border-color: rgba(212, 175, 55, 0.5);
+            background: rgba(30, 30, 30, 0.8);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px -10px rgba(0,0,0,0.8);
+        }
+
+        /* --- DECORATIVE LINES --- */
+        .gold-line {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+            width: 100%;
+            opacity: 0.5;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #555; }
+        
+        .whatsapp-float { animation: float 3s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold selection:text-black">
+
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-gold-gradient rounded-sm transform rotate-45 flex items-center justify-center shadow-lg shadow-gold/20">
+                        <span class="text-black font-bold -rotate-45 text-sm">D</span>
+                    </div>
+                    <span class="font-serif text-2xl font-bold text-white tracking-wide">Decor<span class="text-gold">Nest</span></span>
+                </div>
+
+                <div class="hidden md:flex space-x-10 items-center">
+                    <a href="#home" class="text-xs font-bold uppercase tracking-[0.2em] text-gray-400 hover:text-white transition duration-300">Home</a>
+                    <a href="#about" class="text-xs font-bold uppercase tracking-[0.2em] text-gray-400 hover:text-white transition duration-300">Heritage</a>
+                    <a href="#services" class="text-xs font-bold uppercase tracking-[0.2em] text-gray-400 hover:text-white transition duration-300">Collection</a>
+                    <a href="#contact" class="px-8 py-2.5 btn-royal font-bold text-xs uppercase tracking-widest rounded-sm">Call Now</a>
+                </div>
+
+                <button id="mobile-menu-btn" class="md:hidden text-gold p-2">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-black border-t border-gray-900 absolute w-full">
+            <div class="px-4 py-6 flex flex-col space-y-4 text-center">
+                <a href="#home" class="text-gray-300 hover:text-gold uppercase tracking-widest text-sm py-2">Home</a>
+                <a href="#services" class="text-gray-300 hover:text-gold uppercase tracking-widest text-sm py-2">Collection</a>
+                <a href="#contact" class="btn-royal py-3 text-black font-bold uppercase tracking-widest text-sm rounded-sm">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop" 
+                 class="w-full h-full object-cover opacity-60 scale-105 animate-[pulse_10s_ease-in-out_infinite]" alt="Luxury Interior">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/90 via-black/40 to-[#050505]"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 w-full max-w-6xl mt-16" data-aos="fade-up" data-aos-duration="1000">
+            <p class="text-gold uppercase tracking-[0.3em] text-xs font-bold mb-6 border-b border-gold/30 inline-block pb-2">The Art of Fine Living</p>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif font-bold mb-6 leading-[1.1] text-white">
+                Redefining <br>
+                <span class="text-gold-gradient italic pr-2">Luxury Interiors</span>
+            </h1>
+            <p class="text-gray-300 text-sm md:text-lg mb-12 max-w-2xl mx-auto font-light leading-relaxed tracking-wide">
+                Where German engineering meets Italian elegance. <br class="hidden md:block">
+                Create a waterproof, termite-proof legacy for your home in Nagpur.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <a href="#contact" class="w-64 py-4 btn-royal text-sm font-bold uppercase tracking-widest rounded-sm shadow-2xl shadow-gold/10">Start Project</a>
+                <a href="#services" class="w-64 py-4 border border-white/20 text-white hover:border-gold hover:text-gold transition duration-300 text-sm font-bold uppercase tracking-widest rounded-sm backdrop-blur-sm bg-white/5">View Gallery</a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce opacity-50">
+            <span class="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Scroll</span>
+            <div class="w-[1px] h-12 bg-gradient-to-b from-gold to-transparent"></div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-[#050505] relative z-20 -mt-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-sm text-center group" data-aos="fade-up" data-aos-delay="0">
+                    <div class="w-12 h-12 mx-auto mb-6 rounded-full border border-gold/30 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition duration-500">
+                        <span class="text-xl">💧</span>
+                    </div>
+                    <h3 class="text-lg font-serif font-bold text-white mb-3">100% Waterproof</h3>
+                    <p class="text-gray-500 text-xs leading-6 uppercase tracking-wider">Engineered for endurance in humid climates.</p>
+                </div>
+                <div class="glass-card p-8 rounded-sm text-center group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 mx-auto mb-6 rounded-full border border-gold/30 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition duration-500">
+                        <span class="text-xl">🛡️</span>
+                    </div>
+                    <h3 class="text-lg font-serif font-bold text-white mb-3">Termite Proof</h3>
+                    <p class="text-gray-500 text-xs leading-6 uppercase tracking-wider">Lifetime protection against all pests.</p>
+                </div>
+                <div class="glass-card p-8 rounded-sm text-center group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 mx-auto mb-6 rounded-full border border-gold/30 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition duration-500">
+                        <span class="text-xl">✨</span>
+                    </div>
+                    <h3 class="text-lg font-serif font-bold text-white mb-3">Premium Finish</h3>
+                    <p class="text-gray-500 text-xs leading-6 uppercase tracking-wider">Italian Matte & High-Gloss aesthetics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-charcoal relative">
+        <div class="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-gold/20 to-transparent"></div>
+        
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 px-2">
+                <div class="max-w-2xl">
+                    <h4 class="text-gold uppercase tracking-[0.2em] text-xs font-bold mb-4">Our Collection</h4>
+                    <h2 class="text-4xl md:text-5xl font-serif text-white leading-tight">Designed for <br><span class="text-gold-gradient italic">Perfection</span></h2>
+                </div>
+                <div class="hidden md:block pb-2">
+                    <a href="#contact" class="text-gray-400 hover:text-gold text-sm uppercase tracking-widest transition duration-300 border-b border-transparent hover:border-gold pb-1">View Full Catalog</a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group relative h-[500px] overflow-hidden rounded-sm cursor-pointer" data-aos="fade-up">
+                    <div class="absolute inset-0 bg-gray-800 animate-pulse"></div> 
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2000&auto=format&fit=crop" 
+                         class="absolute inset-0 w-full h-full object-cover transition duration-1000 group-hover:scale-110 opacity-90 group-hover:opacity-100" alt="Kitchen">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-80 group-hover:opacity-90 transition duration-500"></div>
+                    
+                    <div class="absolute bottom-0 left-0 w-full p-8 translate-y-4 group-hover:translate-y-0 transition duration-500">
+                        <div class="w-12 h-[1px] bg-gold mb-4 w-0 group-hover:w-12 transition-all duration-500 delay-100"></div>
+                        <h3 class="text-2xl font-serif text-white mb-2">Modular Kitchens</h3>
+                        <p class="text-gray-300 text-sm font-light mb-4 opacity-0 group-hover:opacity-100 transition duration-500 delay-200">The heart of your home, reimagined.</p>
+                        <span class="text-gold text-xs uppercase tracking-widest opacity-0 group-hover:opacity-100 transition duration-500 delay-300">Discover More</span>
+                    </div>
+                </div>
+                <div class="group relative h-[500px] overflow-hidden rounded-sm cursor-pointer" data-aos="fade-up" data-aos-delay="100">
+                     <img src="https://images.unsplash.com/photo-1558997519-83ea9252edf8?q=80&w=1974&auto=format&fit=crop" 
+                         class="absolute inset-0 w-full h-full object-cover transition duration-1000 group-hover:scale-110 opacity-90 group-hover:opacity-100" alt="Wardrobe">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-80 group-hover:opacity-90 transition duration-500"></div>
+                    
+                    <div class="absolute bottom-0 left-0 w-full p-8 translate-y-4 group-hover:translate-y-0 transition duration-500">
+                        <div class="w-12 h-[1px] bg-gold mb-4 w-0 group-hover:w-12 transition-all duration-500 delay-100"></div>
+                        <h3 class="text-2xl font-serif text-white mb-2">Luxury Wardrobes</h3>
+                        <p class="text-gray-300 text-sm font-light mb-4 opacity-0 group-hover:opacity-100 transition duration-500 delay-200">Organized elegance for your attire.</p>
+                        <span class="text-gold text-xs uppercase tracking-widest opacity-0 group-hover:opacity-100 transition duration-500 delay-300">Discover More</span>
+                    </div>
+                </div>
+
+                <div class="group relative h-[500px] overflow-hidden rounded-sm cursor-pointer" data-aos="fade-up" data-aos-delay="200">
+                     <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1974&auto=format&fit=crop" 
+                         class="absolute inset-0 w-full h-full object-cover transition duration-1000 group-hover:scale-110 opacity-90 group-hover:opacity-100" alt="Living">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-80 group-hover:opacity-90 transition duration-500"></div>
+                    
+                    <div class="absolute bottom-0 left-0 w-full p-8 translate-y-4 group-hover:translate-y-0 transition duration-500">
+                        <div class="w-12 h-[1px] bg-gold mb-4 w-0 group-hover:w-12 transition-all duration-500 delay-100"></div>
+                        <h3 class="text-2xl font-serif text-white mb-2">Living Units</h3>
+                        <p class="text-gray-300 text-sm font-light mb-4 opacity-0 group-hover:opacity-100 transition duration-500 delay-200">Statement pieces for your lounge.</p>
+                        <span class="text-gold text-xs uppercase tracking-widest opacity-0 group-hover:opacity-100 transition duration-500 delay-300">Discover More</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-[#050505] relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-charcoal/50 skew-x-12 transform translate-x-20"></div>
+
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                
+                <div class="w-full lg:w-1/2 relative" data-aos="fade-right">
+                    <div class="absolute top-4 left-4 w-full h-full border border-gold/20 z-0"></div>
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" 
+                         class="relative z-10 w-full h-[500px] object-cover filter grayscale hover:grayscale-0 transition duration-700 ease-in-out shadow-2xl" alt="Interior Detail">
+                    
+                    <div class="absolute -bottom-10 -right-10 bg-charcoal p-8 border border-white/10 shadow-2xl hidden md:block z-20">
+                        <p class="font-serif text-4xl text-gold mb-1">10+</p>
+                        <p class="text-xs uppercase tracking-widest text-gray-400">Years Warranty</p>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-1/2" data-aos="fade-left">
+                    <h4 class="text-gold uppercase tracking-[0.2em] text-xs font-bold mb-6">Who We Are</h4>
+                    <h2 class="text-4xl md:text-5xl font-serif text-white mb-8 leading-tight">
+                        Crafting Elegance in <br> <span class="italic text-gray-400">Nagpur</span> since 2026.
+                    </h2>
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed mb-8 font-light">
+                        At DecorNest, we believe luxury shouldn't come with maintenance headaches. We've revolutionized Nagpur's interior market by replacing traditional wood with high-density uPVC. 
+                        <br><br>
+                        Imagine a kitchen that never swells from water, or a wardrobe that termites can never touch. That is the promise of DecorNest. Pure European aesthetic, built for Indian realities.
+                    </p>
+                    
+                    <div class="flex gap-8 border-t border-white/10 pt-8">
+                        <div>
+                            <span class="block text-3xl font-serif text-white">500+</span>
+                            <span class="text-xs text-gold uppercase tracking-widest">Projects Done</span>
+                        </div>
+                        <div>
+                            <span class="block text-3xl font-serif text-white">100%</span>
+                            <span class="text-xs text-gold uppercase tracking-widest">Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-charcoal relative border-t border-white/5">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-6xl font-serif text-white mb-6">Ready to Transform?</h2>
+            <p class="text-gray-400 mb-12 max-w-lg mx-auto">Visit our showroom on Manewada-Besa Road or book a free consultation call.</p>
+            
+            <div class="bg-[#0a0a0a] border border-white/10 p-2 md:p-4 rounded-sm shadow-2xl flex flex-col md:flex-row gap-0 md:gap-8 overflow-hidden" data-aos="zoom-in">
+                <div class="w-full md:w-1/2 h-64 md:h-auto bg-gray-900 relative group">
+                     <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3722.096362846934!2d79.0881553149326!3d21.10874598595493!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4bf8a8a8a8a8a%3A0x8a8a8a8a8a8a8a8a!2sNagpur!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" 
+                        width="100%" height="100%" style="border:0; filter: grayscale(100%) invert(92%) contrast(83%);" allowfullscreen="" loading="lazy"></iframe>
+                     <div class="absolute inset-0 bg-gold/0 group-hover:bg-gold/10 transition duration-300 pointer-events-none"></div>
+                </div>
+                
+                <div class="w-full md:w-1/2 p-8 text-left flex flex-col justify-center">
+                    <h5 class="text-gold text-xs uppercase tracking-widest mb-4 font-bold">Showroom Address</h5>
+                    <p class="text-white font-serif text-lg mb-6 leading-snug">
+                        Beside RajYog Lawn,<br>
+                        Manewada-Besa Road,<br>
+                        Chandika Nagar, Nagpur.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <a href="tel:7620892674" class="block w-full py-4 btn-royal text-center font-bold text-sm uppercase tracking-widest rounded-sm">
+                            Call: +91 76208 92674
+                        </a>
+                        <a href="https://maps.google.com" target="_blank" class="block w-full py-4 border border-white/20 text-center text-gray-300 hover:text-white hover:border-gold transition duration-300 font-bold text-sm uppercase tracking-widest rounded-sm">
+                            Get Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-12 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                 <div class="w-6 h-6 bg-gold transform rotate-45"></div>
+                 <span class="text-xl font-serif text-white font-bold">DecorNest</span>
+            </div>
+            <p class="text-gray-600 text-xs tracking-widest uppercase">© 2026 Designed in Nagpur.</p>
+            <div class="flex gap-6">
+                <a href="#" class="text-gray-500 hover:text-gold transition">IG</a>
+                <a href="#" class="text-gray-500 hover:text-gold transition">FB</a>
+                <a href="#" class="text-gray-500 hover:text-gold transition">WA</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917620892674" target="_blank" class="fixed bottom-8 right-8 z-50 bg-[#25D366] p-4 rounded-full shadow-2xl hover:scale-110 transition duration-300 whatsapp-float flex items-center justify-center group">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="text-white" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326z"/>
+        </svg>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 100, duration: 1000, easing: 'ease-out-cubic' });
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
